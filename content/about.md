@@ -1,6 +1,4 @@
 ---
-# Everything on the About page (the site's front page) is edited here.
-# Text fields accept inline Markdown: **bold**, *italic*, [links](https://...).
 
 name: Hilmi Ouelhazi
 handle: xDU0
@@ -19,7 +17,6 @@ doing:
   - lead: Automation.
     text: Python, FastAPI
 
-# Experience, newest first
 experience:
   - role: Network Administrator / IT Support
     org: CybershieldTN
@@ -37,7 +34,6 @@ experience:
     text: Supported web application security testing and vulnerability assessments.
     tags: [Web app testing, Vulnerability assessment]
 
-# Education, newest first
 education:
   - degree: Cybersecurity studies
     school: Tekup University
@@ -49,7 +45,6 @@ education:
     school: ISET Charguia
     dates: 2022 – 2025
 
-# Project cards. image = file in content/projects/
 projects:
   - title: TriageLens
     repo: xDU00/triagelens
@@ -74,7 +69,6 @@ projects:
     text: Public archive of the Securinets ISGT CTF 2026 platform. CTFd with a custom Batman/Riddler theme, plugins, challenge assets and a Discord first-blood bot.
     tags: [CTFd, Python, Flask, Discord bot, Nginx]
 
-# Certificates. status: done | progress. image = file in content/certs/ (optional)
 certificates:
   - name: eSOC — Security Operations Certified
     issuer: INE Security
@@ -82,12 +76,17 @@ certificates:
     date: Oct 2026
     image: esoc.png
     url: "https://certs.ine.com/dc7377c8-4cc9-4763-bb71-50d35c391f84#acc.qUJeZCLS"
+  - name: eCIR — Certified Incident Responder
+    issuer: INE Security
+    status: done
+    date: Nov 2026
+    image: ine-ecir-cover.png
+    url: "https://certs.ine.com/e3620e49-2916-4977-863b-b62b3c70d998#acc.rt1fFnpI"
   - name: Certified Ethical Hacker (CEH) v13
     short: CEH v13
     issuer: EC-Council
     status: progress
 
-# Achievements. place: 1st | 2nd | 3rd | Winner
 achievements:
   team: Phr34k$
   team_url: https://ctftime.org/team/278448/
