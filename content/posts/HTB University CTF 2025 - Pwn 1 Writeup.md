@@ -1,11 +1,11 @@
 ---
-title: University CTF 2025 - Tinsel Trouble
+title: "HTB University CTF 2025: Tinsel Trouble"
 published: 2025-12-20
-cover: "./img/unilogo.jpg"
+cover: "./img/covers/htb-university-ctf.png"
 description: HackTheBox University CTF 2025 pwn writeup for SHL33T, a 4-byte x86-64 shellcode challenge that fixes EBX with a left shift.
 image: "./img/unilogo.jpg"
 tags: [CTF, Pwn, Shellcode, BinaryExploitation]
-category: Writeups
+category: CTF Write-ups
 draft: false
 ---
 ## Overview

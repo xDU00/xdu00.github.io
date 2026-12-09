@@ -1,11 +1,11 @@
 ---
-title: Securinets ISGT Guided CTF Writeups
+title: "Securinets ISGT Guided CTF: Write-ups"
 published: 2026-02-26
-cover: "./img/cover.png"
-description: Writeups of challenges in Securinets ISGT Guided CTF.
+cover: "./img/covers/securinets-isgt.png"
+description: "Solutions across web, reverse engineering, hardware, OSINT, stego and encoding: cookie tampering, a forged Python pickle cookie, a password check cracked in Ghidra and more."
 image: "./img/unilogo.jpg"
 tags: [CTF, rev, OSINT, Web]
-category: Writeups
+category: CTF Write-ups
 draft: false
 ---
 

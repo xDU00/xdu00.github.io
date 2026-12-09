@@ -1,10 +1,10 @@
 ---
-title: XLMRat Lab Writeup
+title: "CyberDefenders: XLMRat"
 published: 2026-07-01
-cover: "./img/xlmrat/cover-cd.png"
+cover: "./img/covers/xlmrat-lab-writeup.png"
 description: CyberDefenders XLMRat network forensics writeup covering PCAP triage, script deobfuscation, PE extraction, AsyncRAT attribution, persistence, and C2 analysis.
 tags: [CyberDefenders, XLMRat, NetworkForensics, MalwareAnalysis, Wireshark, PowerShell]
-category: CyberDefenders Labs
+category: DFIR Labs
 sourceLink: "https://cyberdefenders.org/blueteam-ctf-challenges/xlmrat"
 draft: false
 ---

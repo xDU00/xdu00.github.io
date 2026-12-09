@@ -2,10 +2,10 @@
 title: "INE eLearnSecurity Certified SOC Analyst (eSOC) Review"
 emphasis: "Certified SOC Analyst (eSOC)"
 published: 2026-11-10
-description: My review of the eSOC exam and how to prepare for it.
-cover: "./img/esoc/certificate.png"
+description: "I passed INE's eSOC. What the 3-hour hands-on exam looks like (Splunk, Wazuh, Wireshark, TheHive), its pros and cons, and how to prepare."
+cover: "./img/covers/ine-esoc.png"
 tags: [eSOC, INE, Certification, SOC, Splunk, Wazuh, Wireshark, DFIR]
-category: Certifications
+category: Cert Reviews
 credential:
   url: "https://certs.ine.com/dc7377c8-4cc9-4763-bb71-50d35c391f84#acc.qUJeZCLS"
   issuer: INE Security

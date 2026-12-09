@@ -366,3 +366,28 @@ pre{font-size:12px;padding:16px;margin-left:-6px;margin-right:-6px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}@view-transition{navigation:none}*{transition:none!important}}
 @media print{.band,.contents,.shortcuts,.site-footer,.nav,.copy{display:none!important}body{background:#fff}.writeup-shell{display:block;padding:0}.cold-open{padding:20px 0}}
 #gallery{padding-bottom:80px}
+
+/* home: hero card, latest writing */
+.cold-open h1 em{font-style:normal}
+.idcard{display:grid;grid-template-columns:repeat(4,1fr);margin:30px 0 0;border:1px solid var(--rule);border-radius:10px;background:var(--card);overflow:hidden}
+.idcard div{padding:12px 14px;border-left:1px solid var(--rule)}
+.idcard div:first-child{border-left:0}
+.idcard dt{font:10px/1.4 var(--px);text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin:0 0 6px}
+.idcard dd{margin:0;font:13px/1.4 var(--mono)}
+.idcard dd a{color:var(--red)}
+.prose .feat{display:block;text-decoration:none;color:inherit;margin:20px 0 0}
+.prose .feat img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:10px;border:1px solid var(--rule);margin:0 0 16px}
+.feat-meta{display:block;font:12px/1.6 var(--mono);color:var(--red)}
+.feat-title{display:block;font:700 28px/1.2 var(--sans);letter-spacing:-.03em;margin:6px 0 8px}
+.feat-desc{display:block;font-size:16px;line-height:1.65;color:var(--muted)}
+.prose .minis{list-style:none;padding:0;margin:30px 0 18px;display:grid;gap:16px}
+.prose .minis li{margin:0;padding:0}
+.prose .minis a{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;text-decoration:none;color:inherit}
+.prose .minis img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:6px;border:1px solid var(--rule);margin:0}
+.mini-title{display:block;font:600 19px/1.3 var(--sans);letter-spacing:-.02em;margin-top:4px}
+.feat:hover .feat-title,.minis a:hover .mini-title{text-decoration:underline}
+.prose.home .all-posts{font:14px/1.5 var(--mono)}
+@media (max-width:700px){.idcard{grid-template-columns:1fr 1fr}.idcard div:nth-child(3){border-left:0}.idcard div:nth-child(n+3){border-top:1px solid var(--rule)}.prose .minis a{grid-template-columns:110px 1fr;gap:14px}.mini-title{font-size:16px}.feat-title{font-size:23px}}
+.cold-open h1.byline-big{margin:14px 0 0;font-size:clamp(20px,2.3vw,25px);font-weight:400;line-height:1.45;letter-spacing:normal}
+/* smaller certificate cards: three per row on wider screens */
+@media (min-width:701px){.certs{grid-template-columns:repeat(3,1fr);gap:12px}.cert-body{padding:10px 12px 12px;gap:5px}.cert-name{font-size:14.5px}.cert-status{font-size:10px;padding:5px 8px}.ph-name{font-size:28px}.cert-placeholder{padding:16px}}

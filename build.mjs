@@ -37,7 +37,7 @@ const SITE = {
 const NAV = [
   ["About", "/"],
   ["Blog", "/blog/"],
-  ["Art", "/art/"],
+  ["Archive", "/archive/"],
 ];
 
 /* ---------- helpers ---------- */
@@ -175,7 +175,7 @@ function masthead(current) {
 </header>`;
 }
 function footer() {
-  return `<footer class="site-footer"><a class="wordmark" href="/">xDU<span>0</span></a><nav>${SITE.links.map(([n, u]) => `<a href="${u}" rel="noopener" target="_blank">${n} ↗</a>`).join("")}<a href="/rss.xml">RSS</a><a href="#top">Back to the beginning ↑</a></nav></footer>`;
+  return `<footer class="site-footer"><a class="wordmark" href="/">xDU<span>0</span></a><nav>${SITE.links.map(([n, u]) => `<a href="${u}" rel="noopener" target="_blank">${n} ↗</a>`).join("")}<a href="/art/">Art</a><a href="/rss.xml">RSS</a><a href="#top">Back to the beginning ↑</a></nav></footer>`;
 }
 function page({ title, description, url, current, body, image, type = "website", preload, fullTitle, jsonld, published, noindex, card = "summary_large_image", tabTitle }) {
   const full = fullTitle || (title ? `${title} — ${SITE.title}` : `${SITE.title} — ${SITE.tagline}`);
@@ -450,14 +450,25 @@ async function aboutPage(posts) {
 </div>`);
   }
   if (a.contact) parts.push(`<h2>Contact</h2><p class="hello">${Object.entries(a.contact).map(([k, v]) => /^https?:/.test(v) ? `<a href="${esc(v)}"${ext(v)}>${esc(k)} ↗</a>` : `<span>${esc(k)} <code>${esc(v)}</code></span>`).join("")}</p>`);
-  parts.push(`<h2>Latest write-ups</h2><ol class="entries">${posts.slice(0, 3).map(entry).join("")}</ol><p><a href="/blog/">All posts →</a></p>`);
+  if (posts.length) {
+    const [f, ...rest] = posts;
+    const meta = (p) => `<span class="feat-meta">${fmtDate(p.date)} · ${esc(p.category)} · ${p.minutes} min</span>`;
+    parts.push(`<h2>Latest writing</h2>
+<a class="feat" href="${f.url}">${f.cover ? imgTag(f.cover, "", { sizes: "(max-width: 760px) 100vw, 740px", eager: true }) : ""}${meta(f)}<span class="feat-title">${esc(f.title)}</span><span class="feat-desc">${esc(f.description)}</span></a>
+<ol class="minis">${rest.slice(0, 3).map((p) => `<li><a href="${p.url}">${p.cover ? imgTag(p.cover, "", { sizes: "160px" }) : "<span></span>"}<span>${meta(p)}<span class="mini-title">${esc(p.title)}</span></span></a></li>`).join("")}</ol>
+<p class="all-posts"><a href="/blog/">All posts →</a></p>`);
+  }
+  // Writing first, then what I do and build, then the CV-style sections
+  const order = ["Latest writing", "What I do", "Projects", "Certificates", "Experience", "Education", "Achievements", "Contact"];
+  const rank = (h) => { const i = order.findIndex((t) => h.startsWith(`<h2>${t}</h2>`)); return i < 0 ? order.length : i; };
+  parts.sort((x, y) => rank(x) - rank(y));
 
   const body = `<section class="cold-open slim" aria-labelledby="opening">
   <img class="avatar" src="${av.src}" width="96" height="96" alt="${esc(a.handle || "")} avatar" fetchpriority="high">
   <p class="kicker">About${a.location ? ` · ${esc(a.location)}` : ""}</p>
-  <h1 id="opening">${il(a.headline)}</h1>
-  <p class="byline-big">${il(a.byline)}</p>
+  ${a.headline ? `<h1 id="opening">${il(a.headline)}</h1>\n  <p class="byline-big">${il(a.byline)}</p>` : `<h1 id="opening" class="byline-big">${il(a.byline)}</h1>`}
   <p class="lede">${il(a.intro)}</p>
+  ${a.card ? `<dl class="idcard">${a.card.map((c) => `<div><dt>${esc(c.label)}</dt><dd>${il(c.value)}</dd></div>`).join("")}</dl>` : ""}
 </section>
 <div class="column"><article class="prose home">${parts.join("\n")}</article></div>`;
   const og = ogImage({ abs: C("avatar.jpg"), w: 1200 }, "img/og-home.jpg");
@@ -513,6 +524,7 @@ await write("art/index.html", await artPage(art));
 await write("404.html", notFound());
 // keep old URLs working
 await write("labs/index.html", redirect("/blog/"));
+await write("posts/will-ai-kill-the-soc-analyst-job/index.html", redirect("/blog/"));
 await write("labs/cyberdefenders/index.html", redirect("/blog/"));
 await write("labs/htb-sherlocks/index.html", redirect("/blog/"));
 await write("rss.xml", rss(posts));

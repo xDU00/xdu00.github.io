@@ -3,9 +3,9 @@ title: "INE Certified Incident Responder (eCIR) Review"
 emphasis: "Certified Incident Responder (eCIR)"
 published: 2026-12-06
 description: "I passed INE's eCIR. A practical review of the 10-hour investigation exam: format, pros and cons, how I prepared, and ten tips."
-cover: "./img/eCIR/ine-ecir-cover.png"
+cover: "./img/covers/ine-ecir.png"
 tags: [eCIR, INE, IncidentResponse, DFIR, BlueTeam, Wazuh, Wireshark, KAPE]
-category: Certifications
+category: Cert Reviews
 credential:
   url: "https://certs.ine.com/e3620e49-2916-4977-863b-b62b3c70d998#acc.rt1fFnpI"
   issuer: INE Security

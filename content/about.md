@@ -3,9 +3,18 @@
 name: Hilmi Ouelhazi
 handle: xDU0
 
-headline: ~/*whoami*
 byline: "**Hilmi Ouelhazi** (xDU0). Cybersecurity analyst and Master student. CTF Player with [Phr34k$](https://ctftime.org/team/278448/)."
-intro: I share my experiences, write-ups, and personal achievements. Stay tuned for regular updates and feel free to connect with me!
+intro: Write-ups from the blue-team side. DFIR labs, CTF challenges and honest cert reviews.
+
+card:
+  - label: Role
+    value: Cybersecurity Analyst
+  - label: Focus
+    value: DFIR · Threat hunting
+  - label: Now
+    value: Preparing eCTHP
+  - label: Team
+    value: "[Phr34k$](https://ctftime.org/team/278448/)"
 
 doing:
   - lead: SOC & IR.
@@ -82,9 +91,9 @@ certificates:
     date: Nov 2026
     image: ine-ecir-cover.png
     url: "https://certs.ine.com/e3620e49-2916-4977-863b-b62b3c70d998#acc.rt1fFnpI"
-  - name: Certified Ethical Hacker (CEH) v13
-    short: CEH v13
-    issuer: EC-Council
+  - name: eCTHP — Certified Threat Hunting Professional
+    short: eCTHP
+    issuer: INE Security
     status: progress
 
 achievements:

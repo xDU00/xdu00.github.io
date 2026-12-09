@@ -1,10 +1,10 @@
 ---
-title: "HTB Sherlock: Baggage - Write-up"
+title: "HTB Sherlock: Baggage"
 published: 2026-09-22
-cover: "./img/baggage/badge.png"
+cover: "./img/covers/sherlock-writeup.png"
 description: Write-up for HTB's Very Easy Baggage Sherlock, using Windows Shellbags and RecentDocs to reconstruct folder and network-share activity, archive navigation, and evidence of data staging and possible exfiltration.
 tags: [HTB, Sherlocks, DFIR, DigitalForensics, WindowsRegistry, Shellbags]
-category: HTB Sherlocks
+category: DFIR Labs
 sourceLink: "https://app.hackthebox.com/sherlocks/Baggage?tab=play_sherlock"
 draft: false
 ---
