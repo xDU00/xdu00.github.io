@@ -204,6 +204,7 @@ ${image ? `<meta property="og:image" content="${SITE.url}${image}">\n<meta name=
 <meta name="twitter:title" content="${esc(fullTitle || title || SITE.title)}">
 <meta name="twitter:description" content="${esc(description || SITE.description)}">
 ${published ? `<meta property="article:published_time" content="${published}">\n<meta property="article:author" content="${esc(SITE.name)}">\n` : ""}${jsonld ? jsonld + "\n" : ""}
+<link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 ${preload || ""}<style>${CSS}</style>
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.*"}}]},"eagerness":"moderate"}]}</script>
 </head>
@@ -520,6 +521,9 @@ const newest = posts[0] ? isoDate(posts[0].date) : isoDate(new Date());
 await write("sitemap.xml", sitemap([["/", newest], ["/blog/", newest], ["/archive/", newest], ["/art/"], ...posts.map((p) => [p.url, isoDate(p.date)])]));
 await write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${SITE.url}/sitemap.xml\n`);
 await write(".nojekyll", "");
+// self-hosted web fonts (Space Grotesk, Space Mono, Silkscreen) from src/fonts
+for (const f of await fs.readdir(path.join(ROOT, "src/fonts"))) await write(path.join("fonts", f), await fs.readFile(path.join(ROOT, "src/fonts", f)));
+
 // logo / favicon from content/avatar.jpg
 await write("favicon.png", await sharp(C("avatar.jpg")).resize(64, 64).png({ compressionLevel: 9 }).toBuffer());
 await write("apple-touch-icon.png", await sharp(C("avatar.jpg")).resize(180, 180).png({ compressionLevel: 9 }).toBuffer());
