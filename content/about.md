@@ -12,7 +12,7 @@ card:
   - label: Focus
     value: DFIR · Threat hunting
   - label: Now
-    value: Preparing eCTHP
+    value: Preparing CEH
   - label: Team
     value: "[Phr34k$](https://ctftime.org/team/278448/)"
 
@@ -84,17 +84,20 @@ certificates:
     status: done
     date: Oct 2026
     image: esoc.png
-    url: "https://certs.ine.com/dc7377c8-4cc9-4763-bb71-50d35c391f84#acc.qUJeZCLS"
+    url: "https://certs.ine.com/dc7377c8-4cc9-4763-bb71-50d35c391f84"
   - name: eCIR — Certified Incident Responder
     issuer: INE Security
     status: done
     date: Nov 2026
     image: ine-ecir-cover.png
-    url: "https://certs.ine.com/e3620e49-2916-4977-863b-b62b3c70d998#acc.rt1fFnpI"
+    url: "https://certs.ine.com/e3620e49-2916-4977-863b-b62b3c70d998"
   - name: eCTHP — Certified Threat Hunting Professional
     short: eCTHP
     issuer: INE Security
-    status: progress
+    status: done
+    date: Dec 2026
+    image: ecthp.png
+    url: "https://certs.ine.com/c4282bc6-37a0-4647-968d-573df6092ca7"
 
 achievements:
   team: Phr34k$
