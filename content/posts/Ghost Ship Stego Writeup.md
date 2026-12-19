@@ -1,5 +1,5 @@
 ---
-title: "Writeup challenge Ghost Ship Secuninets TEK-UP friendly CTF 2026"
+title: "Writeup challenge Ghost Ship Secunnets TEK-UP friendly CTF 2026"
 published: 2026-12-19
 cover: "./img/ghost-ship/ghost-ship.png"
 description: "Writeup for my ghost-ship stego challenge: a decoy in the red LSBs, a key in the PNG metadata, and the real flag in the green LSBs read column by column."

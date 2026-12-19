@@ -1,5 +1,5 @@
 ---
-title: "Writeup Forensics challenge GTA 6 Secuninets TEK-UP friendly CTF 2026"
+title: "Writeup Forensics challenge GTA 6 Secuinets TEK-UP friendly CTF 2026"
 published: 2026-12-18
 cover: "./img/gta6/lure-page.png"
 description: "Author writeup for my GTA 6 forensics challenge: a ClickFix lure, a fileless PowerShell stealer, a Telegram bot token hidden by string reversal, and XOR + Base32 DNS tunneling, solved from Chrome history, PowerShell logs and a PCAP."
